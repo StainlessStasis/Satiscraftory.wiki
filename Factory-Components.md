@@ -1,3 +1,6 @@
+# Power
+Some factory components need to be [[powered|Power-Grids]] in order to run. Some factory components also *produce* power. The amount of power required/produced varies per component.
+
 ## Miner (Producer)
 To clarify, a Miner IS a Producer. A Producer is a creative-only dev tool which serves the same purpose, without the restrictions of the Miner.
 
