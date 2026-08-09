@@ -1,12 +1,18 @@
 # Power
 Some factory components need to be [[powered|Power-Grids]] in order to run. Some factory components also *produce* power. The amount of power required/produced varies per component.
 
+# Multiblocks
+When placing a factory component, you may see a preview of the model. These are multiblocks - blocks which are composed of a central "controller" block, and several "filler" blocks.
+
+The tint color shows if the placement is valid (blue) or invalid (red). Breaking any block (controller or filler) will break the whole structure. Filler blocks can be interacted with as if you were interacting with the controller block itself.
+
+## Biomass Burner
+A power producer which burns biomass items, such as logs and crops. Each item has a different burn rate, which determines how many items/minute are required to sustain a steady production of power.
+
 ## Miner (Producer)
 To clarify, a Miner IS a Producer. A Producer is a creative-only dev tool which serves the same purpose, without the restrictions of the Miner.
 
-Miners are where your factory begins. They must be placed on a Resource Node, and will extract that node's resource type based on its purity. These resources are infinitely renewable. Miners can store up to 1 stack of the item that they are producing. 
-
-When placing a Miner, you will see a preview of the model - this shows whether the placement is valid, and how much space it requires. This is because Miners are multi-block structures which fill in the model's shape with filler blocks. Breaking a filler block will break the whole structure.
+Miners are where your factory begins. They must be placed on a Resource Node, and will extract that node's resource type based on its purity. These resources are infinitely renewable.
 
 **Dev tools:**
 - Right click with an item in hand to produce that item.
