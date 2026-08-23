@@ -1,1 +1,1 @@
-Wiki is WIP so its kinda ugly and missing information
+OUTDATED - See new wiki: https://moddedmc.wiki/en/project/satiscraftory/latest/docs/getting_started
